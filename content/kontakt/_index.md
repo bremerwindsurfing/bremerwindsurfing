@@ -12,13 +12,14 @@ featured_image: "/images/topbildbwc.jpg"
 
 ## Kontakt {#kontakt}
 
-Am Freitag und am Wochenende ist die beste Zeit, um auf dem BWC-Gelände jemanden vom Vorstand zu treffen und persönlich anzusprechen.
+Freitags zwischen 17h und 19h in der Saison (Mai - Oktober) ist die beste Zeit, um auf dem BWC-Gelände jemanden vom Vorstand zu treffen und persönlich anzusprechen.
+Kündigt euch gerne vorher kurz per E-Mail an.
 
-Einfacher ist es, Anfragen und Anliegen per E-Mail zu schreiben:
+E-Mail Adresse, auch für Anfragen und Anliegen:
 
 <a href="mailto:vorstand@bremerwindsurfing.de" class="btn">vorstand@bremerwindsurfing.de</a>
 
-Die Mails werden zeitnah vom Vorstand beantwortet.
+Die E-Mails werden sobald wie möglich vom Vorstand beantwortet.
 
 ### Anfahrt
 
@@ -42,14 +43,14 @@ D-28359 Bremen
 
 ### V.i.S.d.P.
 
-Torsten Standhartinger, 1. Vorsitzender<br>
-Süntelstrasse 46<br>
-28307 Bremen<br>
-[E-Mail an den 1. Vorsitzenden](mailto:torsten.standhartinger@bremerwindsurfing.de)
+Anna Seidenkranz, 1. Vorsitzende<br>
+Kornstr. 108<br>
+28201 Bremen<br>
+[E-Mail an die 1. Vorsitzende](mailto:anna.seidenkranz@bremerwindsurfing.de)
 
 ### Gültigkeitsbereich
 
-Das Impressum gilt für die Internetpräsenz unter der Adresse **www.bremerwindsurfing.de** (im Folgenden: BWC-WWW / Administrator: Isaac Puch Rojo) im Sinne einer Seitenhierarchie ab dieser Startseite einschließlich server-lokal referenzierter Links zu interaktiven Diensten.
+Das Impressum gilt für die Internetpräsenz unter der Adresse **www.bremerwindsurfing.de** (im Folgenden: BWC-WWW / Administrator: Lemar Schwarz) im Sinne einer Seitenhierarchie ab dieser Startseite einschließlich server-lokal referenzierter Links zu interaktiven Diensten.
 
 Die weitere Nutzung des Informationsangebots dieses Servers impliziert Ihre Zustimmung zu den im Folgenden aufgeführten Bestimmungen.
 

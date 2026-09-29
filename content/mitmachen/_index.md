@@ -82,6 +82,6 @@ Kornstraße 108<br>
 
 </div>
 
-Nachdem der Schlüssel bei uns angekommen ist, wird die **Schlüsselkaution (25€)** zurück überwiesen.
+Nachdem der Schlüssel bei uns angekommen ist, wird die **Schlüsselkaution (25€)** zurück überwiesen. Bitte überprüfe, ob Deine aktuelle IBAN bei uns hinterlegt ist, da eine Überweisung sonst nicht möglich ist.
 
 Falls ihr noch Material im Privatcontainer habt, muss dieses rechtzeitig zum Jahresende ausgeräumt werden.
